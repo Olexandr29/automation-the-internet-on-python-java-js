@@ -736,22 +736,54 @@ The goal of Sprint 5 is to complete the Dynamic Controls feature, close all task
 - Issue # 33 [Standardize EPICs Scope Formatting and Reprioritize Remaining Tasks](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/33)
 - Issue # 32 [Create Report for Sprint 5](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/32)
 
-**Total: 22 Issues**
+- Issue #37 [Refactor Dynamic Controls Page Methods](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/37):
+	- Issue # 38 JS: Refactor Dynamic Controls Page Methods
+	- Issue # 120 Python: Refactor Dynamic Controls Page Methods
+
+**Total: 25 Issues**
 </details>
 
 <details><summary>3) Completed and not completed work</summary>
 
-#### Completed: 10 / 22 Issues
-#### Completion: 45,4%
+#### Completed: 24 / 25 Issues
+#### Completion: 96%
 
 
 ### Completed:
 
+- Issue #22 [Test Automation for Dynamic Controls feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/22):
+	- Issue #20 JS: Test Automation for Dynamic Controls feature
+	- Issue #25 Java: Test Automation for Dynamic Controls feature
 
+- Issue #27 [Fix Failing Automated Tests](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/27):
+	- Issue #24 JS: Fix Failing Automated Tests
+	- Issue #29 Java: Fix Failing Automated Tests
+	- Issue #31 [Update test cases to reflect application changes](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/31)
 
+- Issue #28 [Configure and Use a Centralized Base URL](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/28):
+	- Issue #25 JS: Configure and Use a Centralized Base URL	
+	- Issue #30 Java: Configure and Use a Centralized Base URL	
+
+- Issue #24 [Create first Dockerfile](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/24):
+	- Issue #21 Create first Dockerfile for JavaScript
+	- Issue #26 Create first Dockerfile for Java
+
+- Issue #23 [Create Report for Sprint 4](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/23)
+
+- Issue #25 [Optimize CI Workflow Triggers](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/25):
+		- Issue #27 Java: Optimize CI Workflow Triggers
+- Issue #34 [Refactor Footer Component](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/34):
+	- Issue #33 Java: Refactor Footer Component
+	- Issue #31 JS: Refactor Footer Component
+	- Issue #118 Python: Refactor Footer Component
+- Issue # 33 [Standardize EPICs Scope Formatting and Reprioritize Remaining Tasks](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/33)
+
+- Issue #37 [Refactor Dynamic Controls Page Methods](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/37):
+	- Issue # 38 JS: Refactor Dynamic Controls Page Methods
+	- Issue # 120 Python: Refactor Dynamic Controls Page Methods
 	
 ### Not completed:
-
+- Issue # 32 [Create Report for Sprint 5](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/32)
 
 
 </details>
@@ -759,35 +791,34 @@ The goal of Sprint 5 is to complete the Dynamic Controls feature, close all task
 <details><summary>4) Sprint Review</summary>
 
 ### GitHub Project Board
-![GitHub Project Board](images/sprint-5-1-planed-tasks(22)-excluded-Sprint4-Dynamic-Controls.png)
+![GitHub Project Board](images/sprint-5-1-planed-tasks(25)-excluded-Sprint4.png)
 
 ### Sprint Progress
 
-![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(22-8).png)
+![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-24).png)
 
 ### Pull Requests
 
-<!-- - automation-the-internet-on-python-java-js:
+- automation-the-internet-on-python-java-js:
 
 2 created, 1 merged
 
 - automation-the-internet-on-java:
 
-2 created, 2 merged 
+5 created, 5 merged 
 
 automation-the-internet-on-js:
 
-4 created, 3 merged
+7 created, 7 merged
 
 - automation-the-internet-python:
 
-7 created, 7 merged
-
+2 created, 2 merged
 
 ---
-15 PRs created
+16 PRs created
 
-13 PRs merged -->
+15 PRs merged
 
 ### Test Automation
 18 automated tests implemented
@@ -814,16 +845,17 @@ automation-the-internet-on-js:
 
 
 ### What Didn't Go Well
-<!-- - The task "Test Automation for Dynamic Controls feature" turned out to be more complex than initially estimated, requiring more time than expected. -->
+None
 
 ### Improvement Actions
-<!-- - Set a limit of 22 tasks for the Sprint backlog to more realistic workload.
-- Prepare a reserve task list in case of all planned tasks are completed before the end of the Sprint. -->
+- Set a limit of 22 tasks for the Sprint backlog to more realistic workload.
+- Prepare a reserve task list in case of all planned tasks are completed before the end of the Sprint.
 
 ## Next Sprint
-<!-- 
-- Complete tasks that left from previous Sprint.
-- Refactor the automation framework to improve code quality фтв maintainability. -->
+- Implement a new feature.
+- Continue scaling the framework, including more options for CI/CD and Allure reporting.
+
+
 </details>
 
 </details>
