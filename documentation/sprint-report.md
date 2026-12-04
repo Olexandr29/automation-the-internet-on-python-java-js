@@ -745,8 +745,8 @@ The goal of Sprint 5 is to complete the Dynamic Controls feature, close all task
 
 <details><summary>3) Completed and not completed work</summary>
 
-#### Completed: 24 / 25 Issues
-#### Completion: 96%
+#### Completed: 25 / 25 Issues
+#### Completion: 100%
 
 
 ### Completed:
@@ -781,10 +781,12 @@ The goal of Sprint 5 is to complete the Dynamic Controls feature, close all task
 - Issue #37 [Refactor Dynamic Controls Page Methods](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/37):
 	- Issue # 38 JS: Refactor Dynamic Controls Page Methods
 	- Issue # 120 Python: Refactor Dynamic Controls Page Methods
-	
-### Not completed:
+
 - Issue # 32 [Create Report for Sprint 5](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/32)
 
+	
+### Not completed:
+None
 
 </details>
 
@@ -797,11 +799,15 @@ The goal of Sprint 5 is to complete the Dynamic Controls feature, close all task
 
 ![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-24).png)
 
+![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-25-not-visible).png)
+
+![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-25).png)
+
 ### Pull Requests
 
 - automation-the-internet-on-python-java-js:
 
-2 created, 1 merged
+2 created, 2 merged
 
 - automation-the-internet-on-java:
 
@@ -818,7 +824,7 @@ automation-the-internet-on-js:
 ---
 16 PRs created
 
-15 PRs merged
+16 PRs merged
 
 ### Test Automation
 18 automated tests implemented
@@ -842,6 +848,7 @@ automation-the-internet-on-js:
 - Verified the fix by successfully executing TC41 multiple times, ensuring the test passes with the updated configuration.
 - Implemented reusable helper methods to verify page content after removal and addition.
 - Implemented and integrated a reusable Footer component with shared assertions to verify footer visibility, text content, and link availability across page tests.
+- Completed all 22 tasks from initial plan and extra 3 from reserve list.
 
 
 ### What Didn't Go Well
