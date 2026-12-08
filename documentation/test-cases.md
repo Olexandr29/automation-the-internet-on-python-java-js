@@ -711,3 +711,48 @@ The text "It's enabled!" changed to "It's disabled!".
 
 
 </details>
+
+
+
+
+# Test Suite - JavaScript Alerts
+<details><summary> <b>TC47
+</b> </summary>
+
+
+## TC47 – Verify page content
+### Precondition:
+- The JavaScript Alerts feature is available.
+### Steps to reproduce:
+1. Open the JavaScript Alerts page https://the-internet.herokuapp.com/javascript_alerts
+2. Verify that the page header "The Internet powered by Sauce Labs" is displayed
+3. Verify that the page header consists of the link "The Internet" and the text "powered by Sauce Labs"
+4. Verify that the h3 heading "JavaScript Alerts" is displayed
+5. Verify that the text description "Here are some examples of different JavaScript alerts which can be troublesome for automation"is displayed on the page 
+6. Verify that the following buttons are displayed:
+- "Click for JS Alert"
+- "Click for JS Confirm"
+- "Click for JS Prompt" 
+7. Verify that the h4 heading "Result:" is displayed
+8. Verify that the footer text "Powered by Elemental Selenium and Sauce Labs" is displayed
+9. Verify that the "Elemental Selenium" link is displayed
+10. Verify that the "Sauce Labs" link is displayed
+### Expected result:
+1. The JavaScript Alerts page loaded successfully: 
+    - URL is https://the-internet.herokuapp.com/javascript_alerts
+    - The document `readyState` is `complete`
+2. The page header "The Internet powered by Sauce Labs" header is displayed
+3. The page header consist from the link "The Internet" and the text "powered by Sauce Labs"
+4. The h3 heading "JavaScript Alerts" is displayed
+5. The text description "Here are some examples of different JavaScript alerts which can be troublesome for automation"is displayed
+6. The following buttons are displayed:
+- "Click for JS Alert"
+- "Click for JS Confirm"
+- "Click for JS Prompt" 
+7. The h4 heading "Result:" is displayed
+8. The footer text "Powered by Elemental Selenium and Sauce Labs" is displayed
+9. The "Elemental Selenium" link is displayed
+10. The "Sauce Labs" link is displayed
+
+
+</details>
