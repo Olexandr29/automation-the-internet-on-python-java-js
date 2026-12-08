@@ -455,8 +455,6 @@
     The third image is displayed correctly, no broken image indicator or missing image placeholder is displayed.
 
 
-
-
 </details>
 
 
@@ -716,7 +714,7 @@ The text "It's enabled!" changed to "It's disabled!".
 
 
 # Test Suite - JavaScript Alerts
-<details><summary> <b>TC47
+<details><summary> <b>TC47-...
 </b> </summary>
 
 
@@ -753,6 +751,16 @@ The text "It's enabled!" changed to "It's disabled!".
 8. The footer text "Powered by Elemental Selenium and Sauce Labs" is displayed
 9. The "Elemental Selenium" link is displayed
 10. The "Sauce Labs" link is displayed
+
+## TC48 – JS Alert 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Alert"
+2. Click on the button "Ok"
+### Expected result:
+1. The pop-up with the text "I am a JS Alert" and the button "Ok" are displayed
+2. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared
 
 
 </details>
