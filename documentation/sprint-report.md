@@ -893,7 +893,20 @@ The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framew
 	- Issue #40 Java: Cache Dependencies
 	- Issue #41 JS: Cache Dependencies
 
-	
+- Issue #42 [Configure Test Retries](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/42):
+	- Issue #124 Python: Configure Test Retries
+	- Issue #41 Java: Configure Test Retries
+	- Issue #42 JS: Configure Test Retries
+
+- Issue #43 [Dockerize Automation Project](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/43):
+	- Issue #125 Python: Dockerize Automation Project
+	- Issue #43 Java: Dockerize Automation Project
+	- Issue #42 JS: Dockerize Automation Project
+
+- Issue #44 [Document How to run tests](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/44):
+	- Issue #126 Python: Document How to run tests
+	- Issue #127 Java: Document How to run tests
+	- Issue #43 JS: Document How to run tests
 
 
 **Total: 22 Issues**
@@ -906,10 +919,10 @@ The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framew
 
 
 ### Completed:
-
+None
 
 ### Not completed:
-<!-- None -->
+All
 
 </details>
 
@@ -920,19 +933,15 @@ The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framew
 
 ### Sprint Progress
 
-<!-- ![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-24).png)
-
-![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-25-not-visible).png)
-
-![GitHub Project - sprint-2 progress](images/sprint-5-2-progress(25-25).png) -->
+![GitHub Project - sprint-2 progress](images/Sprint-6-2-22-0.png)
 
 ### Pull Requests
 
-<!-- - automation-the-internet-on-python-java-js:
+- automation-the-internet-on-python-java-js:
 
-2 created, 2 merged
+1 created, 0 merged
 
-- automation-the-internet-on-java:
+<!-- - automation-the-internet-on-java:
 
 5 created, 5 merged 
 
@@ -942,20 +951,22 @@ automation-the-internet-on-js:
 
 - automation-the-internet-python:
 
-2 created, 2 merged
+2 created, 2 merged -->
 
 ---
-16 PRs created
+1 PRs created
 
-16 PRs merged -->
+0 PRs merged
 
 ### Test Automation
+...
 <!-- 18 automated tests implemented -->
 
 ### Test Execution
+...
 <!-- 45*3=135 tests: -->
 
-<!-- 135 Passed, 0 Failed --> -->
+<!-- 135 Passed, 0 Failed -->
 
 ### [Allure Report](https://olexandr29.github.io/automation-the-internet-java/)
 
@@ -965,6 +976,7 @@ automation-the-internet-on-js:
 <details><summary>5) Sprint Retrospective</summary>
 
 ### What Went Well
+ ...
 <!-- - Debugged TC41 by analyzing execution logs and tracing the timeout to the test's overall execution time.
 - Measured the test execution time across three runs (23.8–24.6 seconds) to determine an appropriate timeout.
 - Configured a test-specific Mocha timeout of 30 seconds instead of increasing the global timeout.
@@ -975,13 +987,16 @@ automation-the-internet-on-js:
 
 
 ### What Didn't Go Well
-None
+...
+<!-- None -->
 
 ### Improvement Actions
+...
 <!-- - Set a limit of 22 tasks for the Sprint backlog to more realistic workload.
 - Prepare a reserve task list in case of all planned tasks are completed before the end of the Sprint. -->
 
-## Next Sprint
+### Next Sprint
+...
 <!-- - Implement a new feature.
 - Continue scaling the framework, including more options for CI/CD and Allure reporting. -->
 
