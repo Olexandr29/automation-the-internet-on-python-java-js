@@ -718,7 +718,7 @@ The text "It's enabled!" changed to "It's disabled!".
 </b> </summary>
 
 
-## TC47 – Verify page content
+## TC47 – Verify initial page content
 ### Precondition:
 - The JavaScript Alerts feature is available.
 ### Steps to reproduce:
@@ -792,6 +792,36 @@ The text "It's enabled!" changed to "It's disabled!".
 4. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
 5. The text "You entered: null" under the h4 heading "Result:" is appeared
 
+## TC51 – Verify initial page content after refresh 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Alert"
+2. Press keyboard "Escape" button
+3. Click on the browser refresh button
+4. Click on the button "Click for JS Confirm"
+5. Click outside of the pop-up
+6. Click on the button "Ok"
+7. Repeat Step 3
+8. Click on the button "Click for JS Prompt"
+9. Enter a value to the input field (e.g. "123")
+10. Click on the button "Ok"
+11. Repeat Step 3
+### Expected result:
+1. The pop-up with the text "I am a JS Alert" and the button "Ok" is displayed
+2. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared 
+3. The initial page content should appeared 
+and the text "You successfully clicked an alert" under the h4 heading "Result:" should dissapear
+4. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+5. The pop-up should be displayed and a text under the h4 heading "Result:" should be absent
+6. The text "You clicked: Ok" under the h4 heading "Result:" is appeared
+7. The initial page content should appeared 
+and the text "You clicked: Ok" under the h4 heading "Result:" should dissapear
+8. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+9. The entered value is displayed
+10. The text "You entered: 123" under the h4 heading "Result:" is appeared
+11. The initial page content should appeared 
+and the text "You entered: 123" under the h4 heading "Result:" should dissapear
 
 
 
