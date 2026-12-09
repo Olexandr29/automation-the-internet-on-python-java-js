@@ -455,8 +455,6 @@
     The third image is displayed correctly, no broken image indicator or missing image placeholder is displayed.
 
 
-
-
 </details>
 
 
@@ -709,5 +707,182 @@ The state of the input field became disabled and the text entered by Step 4 is d
 The button title "Disable" changed to "Enable".
 The text "It's enabled!" changed to "It's disabled!".
 
+
+</details>
+
+
+
+
+# Test Suite - JavaScript Alerts
+<details><summary> <b>TC47-...
+</b> </summary>
+
+
+## TC47 – Verify initial page content
+### Precondition:
+- The JavaScript Alerts feature is available.
+### Steps to reproduce:
+1. Open the JavaScript Alerts page https://the-internet.herokuapp.com/javascript_alerts
+2. Verify that the page header "The Internet powered by Sauce Labs" is displayed
+3. Verify that the page header consists of the link "The Internet" and the text "powered by Sauce Labs"
+4. Verify that the h3 heading "JavaScript Alerts" is displayed
+5. Verify that the text description "Here are some examples of different JavaScript alerts which can be troublesome for automation"is displayed on the page 
+6. Verify that the following buttons are displayed:
+- "Click for JS Alert"
+- "Click for JS Confirm"
+- "Click for JS Prompt" 
+7. Verify that the h4 heading "Result:" is displayed
+8. Verify that the footer text "Powered by Elemental Selenium and Sauce Labs" is displayed
+9. Verify that the "Elemental Selenium" link is displayed
+10. Verify that the "Sauce Labs" link is displayed
+### Expected result:
+1. The JavaScript Alerts page loaded successfully: 
+    - URL is https://the-internet.herokuapp.com/javascript_alerts
+    - The document `readyState` is `complete`
+2. The page header "The Internet powered by Sauce Labs" header is displayed
+3. The page header consist from the link "The Internet" and the text "powered by Sauce Labs"
+4. The h3 heading "JavaScript Alerts" is displayed
+5. The text description "Here are some examples of different JavaScript alerts which can be troublesome for automation"is displayed
+6. The following buttons are displayed:
+- "Click for JS Alert"
+- "Click for JS Confirm"
+- "Click for JS Prompt" 
+7. The h4 heading "Result:" is displayed
+8. The footer text "Powered by Elemental Selenium and Sauce Labs" is displayed
+9. The "Elemental Selenium" link is displayed
+10. The "Sauce Labs" link is displayed
+
+## TC48 – Verify JS Alert 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Alert"
+2. Click on the button "Ok"
+### Expected result:
+1. The pop-up with the text "I am a JS Alert" and the button "Ok" are displayed
+2. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared
+
+## TC49 – Verify JS Confirm 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Confirm"
+2. Click on the button "Ok"
+3. Repeat Step 1
+4. Click on the button "Cancel"
+### Expected result:
+1. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+2. The text "You clicked: Ok" under the h4 heading "Result:" is appeared
+3. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+4. The text "You clicked: Cancel" under the h4 heading "Result:" is appeared
+
+## TC50 – Verify JS Prompt 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Prompt"
+2. Enter a value to the input field (e.g. "Hello")
+3. Click on the button "Ok"
+4. Repeat Step 1
+5. Click on the button "Cancel"
+### Expected result:
+1. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+2. The entered value is displayed
+3. The text "You entered: Hello" under the h4 heading "Result:" is appeared
+4. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+5. The text "You entered: null" under the h4 heading "Result:" is appeared
+
+## TC51 – Verify initial page content after refresh 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Alert"
+2. Press keyboard "Escape" button
+3. Click on the browser refresh button
+4. Click on the button "Click for JS Confirm"
+5. Click outside of the pop-up
+6. Click on the button "Ok"
+7. Repeat Step 3
+8. Click on the button "Click for JS Prompt"
+9. Enter a value to the input field (e.g. "123")
+10. Click on the button "Ok"
+11. Repeat Step 3
+### Expected result:
+1. The pop-up with the text "I am a JS Alert" and the button "Ok" is displayed
+2. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared 
+3. The initial page content should appeared 
+and the text "You successfully clicked an alert" under the h4 heading "Result:" should dissapear
+4. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+5. The pop-up should be displayed and a text under the h4 heading "Result:" should be absent
+6. The text "You clicked: Ok" under the h4 heading "Result:" is appeared
+7. The initial page content should appeared 
+and the text "You clicked: Ok" under the h4 heading "Result:" should dissapear
+8. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+9. The entered value is displayed
+10. The text "You entered: 123" under the h4 heading "Result:" is appeared
+11. The initial page content should appeared 
+and the text "You entered: 123" under the h4 heading "Result:" should dissapear
+
+## TC52 – Verify the possibillity using keyboard 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Press Tab key until the button "Click for JS Alert" receives focus
+2. Press Enter key to click on the button "Click for JS Alert"
+3. Press Enter key to click on the button "Ok"
+4. Press Tab key until the button "Click for JS Confirm" receives focus
+5. Press Space key to click on the button "Click for JS Confirm"
+6. Press Space key to clikc on the button "Ok"
+7. Press Tab key until the button "Click for JS Prompt" receives focus
+8. Press Enter key to click on the button "Click for JS Prompt"
+9. Press Escape key to click on the button "Cancel"
+### Expected result:
+1. The button "Click for JS Alert" is focused.
+2. The pop-up with the text "I am a JS Alert" and the button "Ok" is displayed
+3. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared 
+4. The button "Click for JS Confirm" is focused.
+5. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+6. The previous text "You successfully clicked an alert" under the h4 heading "Result:" is dissappeared and the new text "You clicked: Ok" is appeared
+7. The button "Click for JS Confirm" is focused.
+8. The pop-up with the text "I am a JS prompt", the input field and the buttons "Ok" and "Cancel" are displayed
+9. The previous text "You clicked: Ok" under the h4 heading "Result:" is dissappeared and the text "You entered: null" should appeared
+
+
+## TC53 – Verify JS Prompt input field with different input values
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/javascript_alerts is opened.
+### Steps to reproduce:
+1. Click the "Click for JS Prompt" button.
+2. Enter the test data into the Prompt input field.
+3. Click the "Ok" button.
+4. Repeat Steps 1–3 for each test data set.
+
+### Test Data:
+| # | Input value | Description |
+|---|---|---|
+| 1 | `""` | Empty input |
+| 2 | `"   "` | Whitespace only |
+| 3 | `"  Hello"` | Leading spaces |
+| 4 | `"Hello  "` | Trailing spaces |
+| 5 | `"1234567890"` | Numbers |
+| 6 | `"!@#$%^&*()_+"` | Special characters |
+| 7 | `"Hello World"` | Latin characters |
+| 8 | `"Привіт, всім!"` | Cyrillic characters |
+| 9 | `"Test123! Привіт"` | Mixed characters |
+| 10 | Long string | Long input |
+| 11 | `"' OR '1'='1"` | SQL Injection payload |
+| 12 | `"<script>alert('xss')</script>"` | XSS payload |
+
+### Expected result:
+1. The pop-up with the text "I am a JS prompt", the input field and the buttons "Ok" and "Cancel" are displayed.
+2. The input field (Prompt dialog) accepts the entered value and display it without errors.
+3. The text "You entered: {input value}" under the h4 heading "Result:" is appeared. And: 
+- The displayed value matches the entered value, preserving its characters and whitespace.
+- No unexpected JavaScript execution occurs when entering security-related test data.
+4. The pop-up with the text "I am a JS prompt", the input field and the buttons "Ok" and "Cancel" are displayed.
+The input field (Prompt dialog) accepts the entered value and display it without errors.
+The text "You entered: {input value}" under the h4 heading "Result:" is appeared. And: 
+- The displayed value matches the entered value, preserving its characters and whitespace.
+- No unexpected JavaScript execution occurs when entering security-related test data.
 
 </details>
