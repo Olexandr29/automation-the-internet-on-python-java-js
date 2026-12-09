@@ -752,7 +752,7 @@ The text "It's enabled!" changed to "It's disabled!".
 9. The "Elemental Selenium" link is displayed
 10. The "Sauce Labs" link is displayed
 
-## TC48 – JS Alert 
+## TC48 – Verify JS Alert 
 ### Precondition:
 - The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
 ### Steps to reproduce:
@@ -762,5 +762,40 @@ The text "It's enabled!" changed to "It's disabled!".
 1. The pop-up with the text "I am a JS Alert" and the button "Ok" are displayed
 2. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared
 
+## TC49 – Verify JS Confirm 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Confirm"
+2. Click on the button "Ok"
+3. Repeat Step 1
+4. Click on the button "Cancel"
+### Expected result:
+1. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+2. The text "You clicked: Ok" under the h4 heading "Result:" is appeared
+3. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+4. The text "You clicked: Cancel" under the h4 heading "Result:" is appeared
+
+## TC50 – Verify JS Prompt 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Click on the button "Click for JS Prompt"
+2. Enter a value to the input field (e.g. "Hello")
+3. Click on the button "Ok"
+4. Repeat Step 1
+5. Click on the button "Cancel"
+### Expected result:
+1. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+2. The entered value is displayed
+3. The text "You entered: Hello" under the h4 heading "Result:" is appeared
+4. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+5. The text "You entered: null" under the h4 heading "Result:" is appeared
+
+
+
+
+<!-- ## TC?? – Verify Prompt input field 
+empty, min-max, space(Leading, trailing), special sumbols, numbers, sql-inj, CSS,  -->
 
 </details>
