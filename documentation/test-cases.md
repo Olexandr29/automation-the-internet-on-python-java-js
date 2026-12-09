@@ -823,9 +823,66 @@ and the text "You clicked: Ok" under the h4 heading "Result:" should dissapear
 11. The initial page content should appeared 
 and the text "You entered: 123" under the h4 heading "Result:" should dissapear
 
+## TC52 – Verify the possibillity using keyboard 
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/ is opened.
+### Steps to reproduce:
+1. Press Tab key until the button "Click for JS Alert" receives focus
+2. Press Enter key to click on the button "Click for JS Alert"
+3. Press Enter key to click on the button "Ok"
+4. Press Tab key until the button "Click for JS Confirm" receives focus
+5. Press Space key to click on the button "Click for JS Confirm"
+6. Press Space key to clikc on the button "Ok"
+7. Press Tab key until the button "Click for JS Prompt" receives focus
+8. Press Enter key to click on the button "Click for JS Prompt"
+9. Press Escape key to click on the button "Cancel"
+### Expected result:
+1. The button "Click for JS Alert" is focused.
+2. The pop-up with the text "I am a JS Alert" and the button "Ok" is displayed
+3. The text "You successfully clicked an alert" under the h4 heading "Result:" is appeared 
+4. The button "Click for JS Confirm" is focused.
+5. The pop-up with the text "I am a JS Confirm" and the buttons "Ok" and "Cancel" are displayed
+6. The previous text "You successfully clicked an alert" under the h4 heading "Result:" is dissappeared and the new text "You clicked: Ok" is appeared
+7. The button "Click for JS Confirm" is focused.
+8. The pop-up with the text "I am a JS prompt", the input field and the buttons "Ok" and "Cancel" are displayed
+9. The previous text "You clicked: Ok" under the h4 heading "Result:" is dissappeared and the text "You entered: null" should appeared
 
 
-<!-- ## TC?? – Verify Prompt input field 
-empty, min-max, space(Leading, trailing), special sumbols, numbers, sql-inj, CSS,  -->
+## TC53 – Verify JS Prompt input field with different input values
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/javascript_alerts is opened.
+### Steps to reproduce:
+1. Click the "Click for JS Prompt" button.
+2. Enter the test data into the Prompt input field.
+3. Click the "Ok" button.
+4. Repeat Steps 1–3 for each test data set.
+
+### Test Data:
+| # | Input value | Description |
+|---|---|---|
+| 1 | `""` | Empty input |
+| 2 | `"   "` | Whitespace only |
+| 3 | `"  Hello"` | Leading spaces |
+| 4 | `"Hello  "` | Trailing spaces |
+| 5 | `"1234567890"` | Numbers |
+| 6 | `"!@#$%^&*()_+"` | Special characters |
+| 7 | `"Hello World"` | Latin characters |
+| 8 | `"Привіт, всім!"` | Cyrillic characters |
+| 9 | `"Test123! Привіт"` | Mixed characters |
+| 10 | Long string | Long input |
+| 11 | `"' OR '1'='1"` | SQL Injection payload |
+| 12 | `"<script>alert('xss')</script>"` | XSS payload |
+
+### Expected result:
+1. The pop-up with the text "I am a JS prompt", the input field and the buttons "Ok" and "Cancel" are displayed.
+2. The input field (Prompt dialog) accepts the entered value and display it without errors.
+3. The text "You entered: {input value}" under the h4 heading "Result:" is appeared. And: 
+- The displayed value matches the entered value, preserving its characters and whitespace.
+- No unexpected JavaScript execution occurs when entering security-related test data.
+4. The pop-up with the text "I am a JS prompt", the input field and the buttons "Ok" and "Cancel" are displayed.
+The input field (Prompt dialog) accepts the entered value and display it without errors.
+The text "You entered: {input value}" under the h4 heading "Result:" is appeared. And: 
+- The displayed value matches the entered value, preserving its characters and whitespace.
+- No unexpected JavaScript execution occurs when entering security-related test data.
 
 </details>
