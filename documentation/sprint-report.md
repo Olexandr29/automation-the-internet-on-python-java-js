@@ -866,3 +866,148 @@ None
 </details>
 
 </details>
+
+---
+# Sprint 6 
+
+<details><summary><b>Report</b></summary>
+
+<details><summary>1) Sprint Goal</summary>
+
+The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framework.
+</details>
+
+<details><summary>2) Planned Work</summary>
+
+- Issue #38 [Test Design for the JavaScript Alerts feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/38)
+
+- Issue #39 [Test Automation for JavaScript Alerts feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/39):
+	- Issue #122 Python: Test Automation for JavaScript Alerts feature
+	- Issue #39 Java: Test Automation for JavaScript Alerts feature
+	- Issue #40 JS: Test Automation for JavaScript Alerts feature
+
+- Issue #40 [Create Report for Sprint 6](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/40)
+
+- Issue #41 [Cache Dependencies](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/41):
+	- Issue #123 Python: Cache Dependencies
+	- Issue #40 Java: Cache Dependencies
+	- Issue #41 JS: Cache Dependencies
+
+- Issue #42 [Configure Test Retries](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/42):
+	- Issue #124 Python: Configure Test Retries
+	- Issue #41 Java: Configure Test Retries
+	- Issue #42 JS: Configure Test Retries
+
+- Issue #43 [Dockerize Automation Project](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/43):
+	- Issue #125 Python: Dockerize Automation Project
+	- Issue #43 Java: Dockerize Automation Project
+	- Issue #42 JS: Dockerize Automation Project
+
+- Issue #44 [Document How to run tests](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/44):
+	- Issue #126 Python: Document How to run tests
+	- Issue #127 Java: Document How to run tests
+	- Issue #43 JS: Document How to run tests
+
+**Total: 22 Issues**
+</details>
+
+<details><summary>3) Completed and not completed work</summary>
+
+#### Completed: 4 / 22 Issues
+#### Completion: 18,2%
+
+
+### Completed:
+
+- Issue #38 [Test Design for the JavaScript Alerts feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/38)
+
+<!-- - Issue #39 [Test Automation for JavaScript Alerts feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/39): -->
+	- Issue #122 Python: Test Automation for JavaScript Alerts feature
+
+<!-- - Issue #41 [Cache Dependencies](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/41): -->
+	- Issue #123 Python: Cache Dependencies
+
+<!-- - Issue #43 [Dockerize Automation Project](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/43): -->
+	- Issue #125 Python: Dockerize Automation Project
+
+### Not completed:
+18 Issues
+
+</details>
+
+<details><summary>4) Sprint Review</summary>
+
+### GitHub Project Board
+![GitHub Project Board](images/sprint-6-1-Plannd-tasks-22.png)
+
+### Sprint Progress
+
+![GitHub Project - sprint-2 progress](images/Sprint-6-2-4-18.png)
+
+### Pull Requests
+
+- automation-the-internet-on-python-java-js:
+
+2 created, 1 merged
+
+<!-- - automation-the-internet-on-java:
+
+5 created, 5 merged 
+
+automation-the-internet-on-js:
+
+7 created, 7 merged
+ -->
+
+- automation-the-internet-python:
+
+3 created, 3 merged
+
+---
+5 PRs created
+
+4 PRs merged
+
+### Test Automation
+
+18 <!-- * 3 = 54 --> 
+automated tests implemented
+
+### Test Execution
+
+64 tests
+<!-- *3=192 tests: -->
+63 Passed, 1 Failed
+<!-- 189 Passed, 3 Failed -->
+
+### [Allure Report](https://olexandr29.github.io/automation-the-internet-java/)
+
+</details>
+
+
+<details><summary>5) Sprint Retrospective</summary>
+
+### What Went Well
+
+1. Created parametrized test case for input field verification.
+2. Successfully retrieved text content from both WebElements and CSS pseudo-elements.
+
+### What Didn't Go Well
+...
+<!-- None -->
+
+### Improvement Actions
+...
+<!-- - Set a limit of 22 tasks for the Sprint backlog to more realistic workload.
+- Prepare a reserve task list in case of all planned tasks are completed before the end of the Sprint. -->
+
+### Next Sprint
+...
+<!-- - Implement a new feature.
+- Continue scaling the framework, including more options for CI/CD and Allure reporting. -->
+
+
+</details>
+
+</details>
+
