@@ -908,21 +908,30 @@ The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framew
 	- Issue #127 Java: Document How to run tests
 	- Issue #43 JS: Document How to run tests
 
-
 **Total: 22 Issues**
 </details>
 
 <details><summary>3) Completed and not completed work</summary>
 
-#### Completed: 0 / 22 Issues
-#### Completion: 0%
+#### Completed: 4 / 22 Issues
+#### Completion: 18,2%
 
 
 ### Completed:
-None
+
+- Issue #38 [Test Design for the JavaScript Alerts feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/38)
+
+<!-- - Issue #39 [Test Automation for JavaScript Alerts feature](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/39): -->
+	- Issue #122 Python: Test Automation for JavaScript Alerts feature
+
+<!-- - Issue #41 [Cache Dependencies](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/41): -->
+	- Issue #123 Python: Cache Dependencies
+
+<!-- - Issue #43 [Dockerize Automation Project](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/43): -->
+	- Issue #125 Python: Dockerize Automation Project
 
 ### Not completed:
-All
+18 Issues
 
 </details>
 
@@ -933,13 +942,13 @@ All
 
 ### Sprint Progress
 
-![GitHub Project - sprint-2 progress](images/Sprint-6-2-22-0.png)
+![GitHub Project - sprint-2 progress](images/Sprint-6-2-4-18.png)
 
 ### Pull Requests
 
 - automation-the-internet-on-python-java-js:
 
-1 created, 0 merged
+2 created, 1 merged
 
 <!-- - automation-the-internet-on-java:
 
@@ -948,25 +957,28 @@ All
 automation-the-internet-on-js:
 
 7 created, 7 merged
+ -->
 
 - automation-the-internet-python:
 
-2 created, 2 merged -->
+3 created, 3 merged
 
 ---
-1 PRs created
+5 PRs created
 
-0 PRs merged
+4 PRs merged
 
 ### Test Automation
-...
-<!-- 18 automated tests implemented -->
+
+18 <!-- * 3 = 54 --> 
+automated tests implemented
 
 ### Test Execution
-...
-<!-- 45*3=135 tests: -->
 
-<!-- 135 Passed, 0 Failed -->
+64 tests
+<!-- *3=192 tests: -->
+63 Passed, 1 Failed
+<!-- 189 Passed, 3 Failed -->
 
 ### [Allure Report](https://olexandr29.github.io/automation-the-internet-java/)
 
@@ -976,15 +988,9 @@ automation-the-internet-on-js:
 <details><summary>5) Sprint Retrospective</summary>
 
 ### What Went Well
- ...
-<!-- - Debugged TC41 by analyzing execution logs and tracing the timeout to the test's overall execution time.
-- Measured the test execution time across three runs (23.8–24.6 seconds) to determine an appropriate timeout.
-- Configured a test-specific Mocha timeout of 30 seconds instead of increasing the global timeout.
-- Verified the fix by successfully executing TC41 multiple times, ensuring the test passes with the updated configuration.
-- Implemented reusable helper methods to verify page content after removal and addition.
-- Implemented and integrated a reusable Footer component with shared assertions to verify footer visibility, text content, and link availability across page tests.
-- Completed all 22 tasks from initial plan and extra 3 from reserve list. -->
 
+1. Created parametrized test case for input field verification.
+2. Successfully retrieved text content from both WebElements and CSS pseudo-elements.
 
 ### What Didn't Go Well
 ...
