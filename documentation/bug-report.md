@@ -28,3 +28,26 @@ TC37 – Verify image loading
 ### Attachment:
 ![First and second images are broken](images/br01.png)
 
+
+## BRO2 – Potential XSS vulnerability in JS Prompt input handling
+### Precondition:
+- The JavaScript Alerts page https://the-internet.herokuapp.com/javascript_alerts is opened.
+### Steps to reproduce:
+1. Click the "Click for JS Prompt" button.
+2. Enter the test data (`<script>alert('xss')</script>`) into the Prompt input field.
+3. Click the "Ok" button.
+### Expected result:
+The entered value should be displayed as plain text. HTML markup must not be interpreted, and JavaScript execution must not occur.
+### Actual result:
+The entered payload is interpreted as HTML instead of being displayed as plain text.
+### Severity: 
+Medium
+### Priority: 
+Medium
+### Environment: 
+- OS: Windows 11
+- Browser: Chrome Version 152.0.7977.83
+### Test Case: 
+TC64 – Verify JS Prompt input field with XSS payload
+### Attachment:
+![XSS payload interpreted as HTML](images/br02.png)
