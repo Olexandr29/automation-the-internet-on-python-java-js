@@ -908,13 +908,15 @@ The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framew
 	- Issue #127 Java: Document How to run tests
 	- Issue #43 JS: Document How to run tests
 
-**Total: 22 Issues**
+- Issue #47 [Refactor JavaScript Alerts test cases](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/47)
+
+**Total: 23 Issues**
 </details>
 
 <details><summary>3) Completed and not completed work</summary>
 
-#### Completed: 4 / 22 Issues
-#### Completion: 18,2%
+#### Completed: 7 / 23 Issues
+#### Completion: 30,4%
 
 
 ### Completed:
@@ -930,25 +932,33 @@ The goal of Sprint 6 is to verify JavaScript Alerts feature and scale the framew
 <!-- - Issue #43 [Dockerize Automation Project](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/43): -->
 	- Issue #125 Python: Dockerize Automation Project
 
+<!-- - Issue #42 [Configure Test Retries](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/42): -->
+	- Issue #124 Python: Configure Test Retries
+
+<!-- - Issue #44 [Document How to run tests](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/44): -->
+	- Issue #126 Python: Document How to run tests
+	
+- Issue #47 [Refactor JavaScript Alerts test cases](https://github.com/Olexandr29/automation-the-internet-on-python-java-js/issues/47)
+
 ### Not completed:
-18 Issues
+16 Issues
 
 </details>
 
 <details><summary>4) Sprint Review</summary>
 
 ### GitHub Project Board
-![GitHub Project Board](images/sprint-6-1-Plannd-tasks-22.png)
+![GitHub Project Board](images/sprint-6-1-Plannd-tasks-23.png)
 
 ### Sprint Progress
 
-![GitHub Project - sprint-2 progress](images/Sprint-6-2-4-18.png)
+![GitHub Project - sprint-2 progress](images/imagesSprint-6-2-7-16.png)
 
 ### Pull Requests
 
 - automation-the-internet-on-python-java-js:
 
-2 created, 1 merged
+3 created, 2 merged
 
 <!-- - automation-the-internet-on-java:
 
@@ -961,12 +971,12 @@ automation-the-internet-on-js:
 
 - automation-the-internet-python:
 
-3 created, 3 merged
+5 created, 5 merged
 
 ---
-5 PRs created
+8 PRs created
 
-4 PRs merged
+7 PRs merged
 
 ### Test Automation
 
